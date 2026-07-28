@@ -1,0 +1,26 @@
+{
+  "execution_id": "exec_d0cd0cd0cd0c",
+  "schema_version": "1.1",
+  "timestamp_start": "2026-07-27T00:00:00Z",
+  "timestamp_end": "2026-07-27T00:00:00Z",
+  "input_hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "output_hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "observable_snapshot_hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "violation_vector": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "risk_signal": 0.0,
+  "confidence": 0.75,
+  "trust_stage": 2,
+  "policy_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "policy_version": "documentation-example",
+  "action": "allow",
+  "signature": "55c38b3fd3d87f69e7c1c51656a8b42f9be58d634d30ff6f4f5b1e5b201b246edc803f93822e11ae976c54019c7c51e8dc21023596bea8fa5251e95e14143601"
+}

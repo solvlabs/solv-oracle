@@ -1,0 +1,40 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "solv-oracle"
+version = "0.1.0"
+description = "ORACLE by Solv Labs, Inc. PBC — governance infrastructure for autonomous agents. Ships the offline verifier: confirm a signed ORACLE decision with only a public key."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Solv Labs, Inc. PBC" }]
+keywords = ["attestation", "governance", "ed25519", "verification", "agent", "audit"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Security :: Cryptography",
+]
+
+# Single runtime dependency, by design. The verifier must run anywhere.
+dependencies = [
+  "cryptography>=42",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+oracle-verify = "solv_oracle.verify.cli:main"
+
+[project.urls]
+Homepage = "https://solvrisk.xyz"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/solv_oracle"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/solv_oracle", "tests", "examples", "README.md", "LICENSE", "pyproject.toml"]
